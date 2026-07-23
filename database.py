@@ -3,7 +3,7 @@ from datetime import datetime
 
 class Database:
     def __init__(self, db_name="bot_data.db"):
-        self.conn = sqlite3.connect(db_name, check_same_thread=False)
+        self.conn = sqlite3.connect(db_name, check_same_thread=False, timeout=30)
         self.create_tables()
 
     def create_tables(self):
@@ -83,9 +83,13 @@ class Database:
         return self.conn.cursor().execute("SELECT * FROM settings").fetchone()
 
     def update_settings(self, card=None, perc=None, pw=None):
-        if card is not None: self.conn.cursor().execute("UPDATE settings SET card_number=? WHERE id=1", (card,))
-        if perc is not None: self.conn.cursor().execute("UPDATE settings SET savings_percent=? WHERE id=1", (perc,))
-        if pw is not None: self.conn.cursor().execute("UPDATE settings SET password=? WHERE id=1", (pw,))
+        cursor = self.conn.cursor()
+        if card is not None: 
+            cursor.execute("UPDATE settings SET card_number=? WHERE id=1", (card,))
+        if perc is not None: 
+            cursor.execute("UPDATE settings SET savings_percent=? WHERE id=1", (perc,))
+        if pw is not None: 
+            cursor.execute("UPDATE settings SET password=? WHERE id=1", (pw,))
         self.conn.commit()
 
     def add_goal(self, n, t):

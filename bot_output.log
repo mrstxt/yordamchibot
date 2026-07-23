@@ -1,0 +1,42 @@
+nohup: ignoring input
+2026-07-23 09:22:52,573 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-23 09:22:52,573 [INFO] --- Designer Bot ishga tushmoqda ---
+2026-07-23 09:22:53,579 [ERROR] ❌ Botni ishga tushirishda xatolik: database is locked
+356 [INFO] PingTask started
+2026-07-23 09:22:52,556 [INFO] Started 20 HandlerTasks
+2026-07-23 09:22:52,556 [INFO] ✅ User Session ishga tushdi.
+2026-07-23 09:22:52,573 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-23 09:22:52,573 [INFO] --- Designer Bot ishga tushmoqda ---
+2026-07-23 09:22:53,579 [ERROR] ❌ Botni ishga tushirishda xatolik: database is locked
+2026-07-23 09:24:19,081 [INFO] Signal qabul qilindi, bot to'xtatilmoqda...
+2026-07-23 09:24:19,915 [INFO] Bot to'xtatilmoqda...
+2026-07-23 09:24:19,923 [INFO] Scheduler has been shut down
+2026-07-23 09:24:19,926 [INFO] ✅ Bot to'xtatildi.
+2026-07-23 09:24:25,533 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-23 09:24:25,533 [INFO] --- Designer Bot ishga tushmoqda ---
+2026-07-23 09:24:25,620 [INFO] Connecting...
+2026-07-23 09:24:25,714 [INFO] Connected! Production DC2 - IPv4
+2026-07-23 09:24:25,715 [INFO] NetworkTask started
+2026-07-23 09:24:26,153 [INFO] Session initialized: Layer 158
+2026-07-23 09:24:26,153 [INFO] Device: CPython 3.12.3 - Pyrogram 2.0.106
+2026-07-23 09:24:26,153 [INFO] System: Linux 6.8.0-48-generic (en)
+2026-07-23 09:24:26,153 [INFO] Session started
+2026-07-23 09:24:26,155 [INFO] PingTask started
+2026-07-23 09:24:26,369 [INFO] Started 20 HandlerTasks
+2026-07-23 09:24:26,369 [INFO] ✅ Bot (Admin) sessiyasi ishga tushdi.
+2026-07-23 09:24:26,370 [INFO] ✅ Ma'lumotlar bazasi ishga tushdi.
+2026-07-23 09:24:26,371 [INFO] Added job "reminders" to job store "default"
+2026-07-23 09:24:26,372 [INFO] Scheduler started
+2026-07-23 09:24:26,372 [INFO] ✅ Eslatmalar tizimi (Scheduler) ishga tushdi.
+2026-07-23 09:24:26,372 [INFO] --- Bot hozirda ishlamoqda! ---
+2026-07-23 09:24:26,372 [INFO] User Session ishga tushmoqda. Agar terminalda raqam so'ralsa, kiriting.
+2026-07-23 09:24:26,392 [INFO] Connecting...
+2026-07-23 09:24:26,489 [INFO] Connected! Production DC2 - IPv4
+2026-07-23 09:24:26,490 [INFO] NetworkTask started
+2026-07-23 09:24:26,932 [INFO] Session initialized: Layer 158
+2026-07-23 09:24:26,932 [INFO] Device: CPython 3.12.3 - Pyrogram 2.0.106
+2026-07-23 09:24:26,933 [INFO] System: Linux 6.8.0-48-generic (en)
+2026-07-23 09:24:26,933 [INFO] Session started
+2026-07-23 09:24:26,935 [INFO] PingTask started
+2026-07-23 09:24:27,150 [INFO] Started 20 HandlerTasks
+2026-07-23 09:24:27,150 [INFO] ✅ User Session ishga tushdi.
