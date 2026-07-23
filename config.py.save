@@ -1,0 +1,18 @@
+# Telegram API ma'lumotlari (my.telegram.org dan olasiz)
+API_ID = 123456  # Bu yerga API ID ni qo'ying
+API_HASH = "your_api_hash_here"
+
+# Bot tokeni (BotFather dan olasiz)
+BOT_TOKEN = "your_bot_token_here"
+
+# Sizning ishchi guruhingiz (Topiclar bor guruh) ID si
+# Guruh ID sini bilish uchun botni guruhga qo'shib /id deb yozing
+WORK_GROUP_ID = -100123456789 
+
+# Topic (Mavzu) ID lari
+TOPIC_LIDLAR = 1
+TOPIC_TASDIQLANGAN =TOPIC_HISOB_KITOB = 3
+TOPIC_TUGATILGAN = 4
+
+# Bot uchun kirish paroli
+ADMIN_PASSWORD = "admin" 
